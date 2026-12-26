@@ -1,7 +1,9 @@
+
 <div align="center">
 
 # Zecho
 
+<p align="center"><b>Team: <a href="https://github.com/SriniXO">Srinivasan</a> <a href="https://github.com/rshd123">Arshad</a></b></p>
 
 </div>
 
@@ -228,9 +230,3 @@ GET  /llm/test     the configured LLM is reachable
 POST /ask          question -> answer with page citations
 ```
 
-## Team
-
-| | GitHub | |
-|---|---|---|
-| Srinivasan | [SriniXO](https://github.com/SriniXO) | 
-| rshd123 | [rshd123](https://github.com/rshd123) | 
